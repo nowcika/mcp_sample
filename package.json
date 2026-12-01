@@ -1,0 +1,21 @@
+{
+  "name": "mcp-skills-sample",
+  "version": "0.1.0",
+  "description": "로컬 stdio MCP 서버가 도구(tools)와 스킬(skills)을 함께 제공하는 샘플",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "mcp-skills-sample": "src/server.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node test/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "zod": "^4.2.0"
+  }
+}
